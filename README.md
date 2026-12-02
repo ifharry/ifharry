@@ -1,1 +1,1 @@
-infra @ [infernce.net](https://inference.net); https://github.com/harryet
+infra @ [infernce.net](https://inference.net); [github.com/harryet](https://github.com/harryet)
